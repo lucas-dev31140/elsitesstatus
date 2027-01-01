@@ -5,10 +5,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/elsites.fr.ico",
     "slug": "site-principal",
     "status": "up",
-    "uptime": "84.00%",
+    "uptime": "84.04%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "25.95%",
+    "uptimeMonth": "29.00%",
     "uptimeYear": "82.87%",
     "time": 527,
     "timeDay": 710,
@@ -16,7 +16,6 @@
     "timeMonth": 520,
     "timeYear": 528,
     "dailyMinutesDown": {
-      "2026-01-01": 246,
       "2026-01-04": 146,
       "2026-01-06": 1135,
       "2026-01-05": 266,
@@ -125,9 +124,9 @@
     "url": "https://client.elsites.fr",
     "icon": "https://icons.duckduckgo.com/ip3/client.elsites.fr.ico",
     "slug": "espace-client",
-    "status": "up",
-    "uptime": "84.98%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "85.02%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "84.05%",
@@ -135,7 +134,7 @@
     "timeDay": 1475,
     "timeWeek": 1363,
     "timeMonth": 1405,
-    "timeYear": 1554,
+    "timeYear": 1553,
     "dailyMinutesDown": {
       "2026-01-02": 19,
       "2026-01-08": 394,
@@ -213,7 +212,8 @@
       "2026-10-10": 1440,
       "2026-10-09": 1440,
       "2026-10-08": 1440,
-      "2026-10-07": 480
+      "2026-10-07": 480,
+      "2027-01-01": 0
     }
   },
   {
@@ -222,7 +222,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/web.elsites.fr.ico",
     "slug": "serveur-web",
     "status": "up",
-    "uptime": "90.88%",
+    "uptime": "90.90%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -231,9 +231,8 @@
     "timeDay": 2275,
     "timeWeek": 1715,
     "timeMonth": 1682,
-    "timeYear": 1712,
+    "timeYear": 1713,
     "dailyMinutesDown": {
-      "2026-01-01": 246,
       "2026-01-04": 145,
       "2026-01-06": 1135,
       "2026-01-05": 265,
